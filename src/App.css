@@ -1,0 +1,83 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+.login-container,
+.home-container,
+.not-found-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  min-height: 100vh;
+}
+
+img {
+  max-width: 300px;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+}
+
+label {
+  color: #475569;
+  font-weight: bold;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+button {
+  background-color: #d946ef;
+  color: #ffffff;
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.error-msg {
+  color: red;
+  font-size: 14px;
+  margin-top: 8px;
+  text-align: center;
+}
+
+h1 {
+  color: #000000;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.home-logo {
+  width: 150px;
+  margin-bottom: 20px;
+}
+
+.logout-button {
+  margin-top: 20px;
+}
+
+.not-found-container h1 {
+  font-size: 28px;
+  margin-top: 20px;
+}
+
+.not-found-container p {
+  color: #475569;
+  font-size: 16px;
+}
